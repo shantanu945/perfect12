@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfect Branding Agency – Digital Marketing, Web Design & Development</title>
+
+<!-- SEO Meta -->
+<meta name="description" content="Perfect Branding Agency is a top digital marketing agency providing digital marketing services, web design, website development, and online marketing solutions.">
+<meta name="keywords" content="digital marketing agency, digital marketing services, digital marketing freelancer, digital agency marketing, online marketing and advertising, online digital marketing, digital marketing company, website design, website development, web design agency, web designers near me">
+<meta name="author" content="Perfect Branding Agency">
+
+<!-- Open Graph Meta -->
+<meta property="og:title" content="Perfect Branding Agency – Digital Marketing, Web Design & Development">
+<meta property="og:description" content="Perfect Branding Agency provides expert digital marketing services, web design, website development, and online marketing solutions to grow your business.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourdomain.com/">
+<meta property="og:image" content="https://yourdomain.com/preview-image.jpg">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Perfect Branding Agency – Digital Marketing, Web Design & Development">
+<meta name="twitter:description" content="Perfect Branding Agency provides expert digital marketing services, web design, website development, and online marketing solutions.">
+<meta name="twitter:image" content="https://yourdomain.com/preview-image.jpg">
+
+<!-- Favicons (minimal setup) -->
+<!-- Favicon -->
+<link rel="icon" href="favicon_multi.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="favicon_multi.ico">">
+
+<!-- Tailwind & Icons -->
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+body,html{width:100%;height:100%;overflow-x:hidden;scroll-behavior:smooth;background:#111;color:#fff;}
+
+/* Gradient BG */
+.animated-gradient{background:linear-gradient(-45deg,#ee7752,#e73c7e,#23a6d5,#23d5ab);background-size:400% 400%;animation:gradient 15s ease infinite;}
+@keyframes gradient{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+/* Hero */
+.hero-section{position:relative;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:700px;}
+
+/* Animations */
+.animate-float{animation:floatText 6s ease-in-out infinite;}
+@keyframes floatText{0%,100%{transform:translateY(0px);}50%{transform:translateY(-20px);}}
+
+/* Fade In */
+.fade-in{opacity:0;transform:translateY(30px);transition:all 0.8s ease;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<!-- Particle Background -->
+<div id="particles-js" class="absolute inset-0 -z-10"></div>
+
+<!-- Navigation -->
+<nav class="fixed w-full bg-black bg-opacity-50 backdrop-blur-md z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-20 items-center">
+      <!-- Branding -->
+      <span class="text-2xl font-bold text-white">Perfect Branding Agency</span>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:block">
+        <div class="ml-10 flex items-baseline space-x-4">
+          <a href="#home" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium">Home</a>
+          <a href="#why-choose-us" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium">Why Choose Us</a>
+          <a href="#what-we-do" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium">What We Do</a>
+          <a href="#contact" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium">Contact</a>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="menu-toggle" class="text-gray-300 focus:outline-none text-2xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-black bg-opacity-90">
+    <a href="#home" class="block px-4 py-2 text-gray-300 hover:text-cyan-400">Home</a>
+    <a href="#why-choose-us" class="block px-4 py-2 text-gray-300 hover:text-cyan-400">Why Choose Us</a>
+    <a href="#what-we-do" class="block px-4 py-2 text-gray-300 hover:text-cyan-400">What We Do</a>
+    <a href="#contact" class="block px-4 py-2 text-gray-300 hover:text-cyan-400">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero-section animated-gradient">
+  <div class="hero-content fade-in">
+    <h1 class="text-4xl md:text-6xl font-bold mb-6 animate-float bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
+      Transform Your Digital Presence
+    </h1>
+    <p class="text-xl md:text-2xl mb-8 text-gray-200">
+      We provide digital marketing services, website design, website development, and online marketing solutions that grow your business.
+    </p>
+    <button class="bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+      Get Started
+    </button>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section id="why-choose-us" class="py-20 bg-gray-800">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 fade-in">Why Choose Us</h2>
+    <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-12 fade-in">We are your trusted digital marketing agency offering expert digital services to elevate your online presence.</p>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-700 p-8 rounded-xl fade-in">
+        <i class="fas fa-rocket text-cyan-400 text-3xl mb-4"></i>
+        <h3 class="text-xl font-semibold text-white mb-2">Cutting-Edge Tech</h3>
+        <p class="text-gray-300">We use the latest technologies for website development and digital marketing services.</p>
+      </div>
+      <div class="bg-gray-700 p-8 rounded-xl fade-in">
+        <i class="fas fa-users text-purple-400 text-3xl mb-4"></i>
+        <h3 class="text-xl font-semibold text-white mb-2">Expert Team</h3>
+        <p class="text-gray-300">Our professionals deliver exceptional results in digital marketing, web design, and development.</p>
+      </div>
+      <div class="bg-gray-700 p-8 rounded-xl fade-in">
+        <i class="fas fa-chart-line text-pink-400 text-3xl mb-4"></i>
+        <h3 class="text-xl font-semibold text-white mb-2">Result-Driven</h3>
+        <p class="text-gray-300">Our strategies boost ROI and maximize your online brand presence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- What We Do -->
+<section id="what-we-do" class="py-20 bg-gray-900">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 fade-in">What We Do</h2>
+    <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-12 fade-in">From digital marketing to web design and development, we cover all your online business needs.</p>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-800 p-8 rounded-xl fade-in">
+        <h3 class="text-xl font-semibold text-white mb-2">Digital Marketing</h3>
+        <p class="text-gray-300">SEO, PPC, social media, content, and email campaigns designed to grow your business.</p>
+      </div>
+      <div class="bg-gray-800 p-8 rounded-xl fade-in">
+        <h3 class="text-xl font-semibold text-white mb-2">Web Design & Development</h3>
+        <p class="text-gray-300">Custom responsive websites built with modern tech for agencies, freelancers, and companies.</p>
+      </div>
+      <div class="bg-gray-800 p-8 rounded-xl fade-in">
+        <h3 class="text-xl font-semibold text-white mb-2">Online Advertising</h3>
+        <p class="text-gray-300">End-to-end solutions to maximize engagement and sales for your brand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-10 bg-gray-800 text-center">
+  <h2 class="text-3xl text-white mb-6">Contact Us</h2>
+  <p class="text-gray-300 mb-2">Email: <a href="mailto:perfectba@gmail.com" class="text-cyan-400">perfectba@gmail.com</a></p>
+  <p class="text-gray-300">Address: Near Transport Nagar, Udaipur</p>
+</section>
+
+<!-- Footer -->
+<footer class="py-6 bg-gray-900 text-center text-gray-400">
+  <p>&copy; 2025 Perfect Branding Agency. All Rights Reserved.</p>
+  <div class="flex justify-center gap-6 mt-2">
+    <a href="https://facebook.com/your-page" target="_blank" aria-label="Facebook" class="text-blue-600 text-2xl"><i class="fab fa-facebook"></i></a>
+    <a href="https://www.instagram.com/perf.ectagency?igsh=MXNkMHA4MTAwcDJqcg==" target="_blank" aria-label="Instagram" class="text-pink-500 text-2xl"><i class="fab fa-instagram"></i></a>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/917014895015?text=Hi%2C%20I%20visited%20your%20site" 
+   target="_blank" 
+   class="fixed bottom-5 right-5 w-16 h-16 rounded-full bg-green-500 flex items-center justify-center shadow-lg animate-pulse text-white z-50"
+   title="Chat on WhatsApp">
+   <i class="fab fa-whatsapp text-2xl"></i>
+</a>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+// Particles.js config inline
+particlesJS("particles-js", {
+  "particles": {
+    "number": {"value": 80,"density": {"enable": true,"value_area": 800}},
+    "color": {"value": "#ffffff"},
+    "shape": {"type": "circle"},
+    "opacity": {"value": 0.5},
+    "size": {"value": 3,"random": true},
+    "line_linked": {"enable": true,"distance": 150,"color": "#ffffff","opacity": 0.3,"width": 1},
+    "move": {"enable": true,"speed": 2}
+  },
+  "interactivity": {
+    "events": {"onhover": {"enable": true,"mode": "repulse"}}
+  },
+  "retina_detect": true
+});
+
+// Fade-in effect
+const faders=document.querySelectorAll('.fade-in');
+const appearOnScroll=new IntersectionObserver((entries,observer)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
+  });
+},{threshold:0.2});
+faders.forEach(fader=>appearOnScroll.observe(fader));
+
+// Mobile menu toggle
+const menuBtn=document.getElementById("menu-toggle");
+const mobileMenu=document.getElementById("mobile-menu");
+menuBtn.addEventListener("click",()=>{mobileMenu.classList.toggle("hidden");});
+</script>
+</body>
+</html>
+
